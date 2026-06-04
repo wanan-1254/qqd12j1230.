@@ -1,0 +1,1 @@
+(function hitokoto(){var hitokoto="我们控制，我们收容，我们保护。";var dom=document.querySelector('#hitokoto');Array.isArray(dom)?dom[0].innerText=hitokoto:dom.innerText=hitokoto;})()
